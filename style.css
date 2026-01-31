@@ -1,0 +1,141 @@
+
+
+#navlist{
+     width: 94%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    
+    
+}
+nav{
+    width: 95%;
+}
+#navlogo{
+    font-size: 30px;
+    color: azure;
+    /* animation-name: navlogo;
+    animation-duration: 2s;
+    animation-timing-function: linear ;
+    animation-iteration-count: 1;
+    animation-delay: 1s; */ 
+    transition: all;
+    transition-duration: 2s;
+    transition-delay: 1s;
+
+}
+/* @keyframes navlogo{
+    from {
+    transform: rotate(0deg);
+      
+    }
+    to {
+
+    transform: rotate(360deg);
+      
+    }
+  } */
+
+  #navlogo:hover{
+    transform: rotate(360deg);
+
+  }
+
+    
+
+a{
+    text-decoration: none; 
+    color: azure;
+    font-size: 20px;
+
+   
+   
+}
+*{
+    background-color;
+}
+
+.navcontainer{
+    height: 15vh;
+    width:100vw ;
+   
+    background-color: #00DBDE;
+    background-image: linear-gradient(90deg, #00DBDE 0%, #FC00FF 100%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+ #navitem{
+    display: flex;
+    gap: 40px;
+ }
+
+ .maincontainer{
+    border: 2px solid rgb(7, 7, 7);
+    /* background-color: bisque; */
+    display: flex;
+
+    /* justify-content: center;
+    align-items: center; */
+    margin-left: 200px;
+    margin-right:200px;
+    padding:10px ;
+    /* height: 100vh;
+    width: 100vw; */
+    background-color: azure;
+    box-shadow: -10px -10px 5px -5px black;
+ }
+
+ .rightbox img{
+    height: 400px;
+    width: 400px;
+    padding: 8px;
+    border-radius: 20px;
+    transition: all;
+    transition-duration: 2s;
+    transition-delay: 1s;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+}
+.rightbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+
+
+}
+
+.rightbox img:hover{
+    transform: rotate(360deg);
+
+  }
+
+#footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    position: relative;
+    margin-top: 0%;
+
+    font-size: 50px;
+    overflow: none;
+
+}
+
+
+.leftbox{
+    display: flex;
+
+    flex-direction:column;
+    font-style: italic;
+    
+}
+
+
